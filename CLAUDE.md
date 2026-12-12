@@ -13,13 +13,24 @@ Este archivo es para quien **mejora la skill**. Para editar un vídeo, la guía 
 - **La marca viene del proyecto privado de La Chola** (carpeta `brand/`, la tiene Mirko). No cambies a mano los logos,
   la fuente ni los motivos de `video-lachola/marca/`. Si falta o cambia algo, pídeselo a Mirko, que lo actualiza con
   `herramientas/sincronizar-marca.sh`. Los textos de `MARCA.md` y `marca.json` sí se pueden mejorar, con su OK.
-- **No trabajes en `main`.** Cada mejora va en su rama, y se sube con un Pull Request que Mirko revisa y fusiona:
-  ```bash
-  git switch main && git pull && git switch -c mejora/<tema>
-  ```
-  ```bash
-  git push -u origin mejora/<tema> && gh pr create --fill
-  ```
+- **Las mejoras entran por Pull Request desde tu copia (fork).** El repo es público y solo DGZ Consulting puede subir
+  cambios a él directamente. Tú trabajas en tu copia, con tu cuenta de GitHub, y Mirko revisa y fusiona tus cambios.
+  - Una vez, en la carpeta donde lo instalaste (`~/lachola-video-skill`), con la [CLI de GitHub](https://cli.github.com)
+    (`brew install gh` y `gh auth login`):
+    ```bash
+    gh repo fork --remote
+    ```
+    Eso crea tu copia en GitHub. `origin` pasa a ser tu copia, y `upstream` el repo de DGZ.
+  - Para cada mejora, una rama nueva que parte de lo último publicado:
+    ```bash
+    git fetch upstream && git switch -c mejora/<tema> upstream/main
+    ```
+  - Para proponerla (después de probarla):
+    ```bash
+    git push -u origin mejora/<tema> && gh pr create --repo DGZ-Consulting/lachola-video-skill --fill
+    ```
+  - Para ponerte al día cuando Mirko fusione algo: `git switch main && git pull upstream main`.
+  - Nunca trabajes directamente en `main`.
 - **Commits:** una frase en español que diga qué cambia, sin prefijos tipo `feat:`.
 - `plantillas/build.py` usa solo la biblioteca estándar de Python (nada de `pip install`) y tiene que funcionar con el
   `python3` del Mac. Ejecútalo siempre con `python3 -I`.

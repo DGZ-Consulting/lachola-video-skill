@@ -68,7 +68,9 @@ CLAUDE.md                          reglas para quien mejora la skill
 
 ## Mejorar la skill
 
-Lee `CLAUDE.md`: cada mejora va en su rama, se prueba con un vídeo de prueba y se sube con un Pull Request.
+Cualquiera puede proponer mejoras con su cuenta de GitHub. Haz una copia (fork) del repo, crea una rama, prueba el cambio
+con un vídeo de prueba y abre un Pull Request: DGZ Consulting lo revisa y lo fusiona. Los pasos y las reglas están en
+`CLAUDE.md` (Claude los lee solo si abres Claude Code en esta carpeta).
 
 ## Uso y derechos
 

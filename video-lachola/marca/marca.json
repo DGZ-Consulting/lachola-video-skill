@@ -59,7 +59,10 @@
     "rosa": "#C77D7E",
     "morado": "#31155E",
     "fucsia": "#E0447C",
-    "naranja": "#C06E37"
+    "naranja": "#C06E37",
+    "tocapu_negro": "#2C2C2C",
+    "tocapu_turquesa": "#00ADC6",
+    "tocapu_crema": "#E4D7C0"
   },
   "proporcion": "negro 65 % · oro 20 % · blanco, turquesa y manta 5 % cada uno",
   "franja": "motivos/franja-aguayo.svg",

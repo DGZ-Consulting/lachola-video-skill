@@ -62,7 +62,13 @@ video-lachola/plantillas/build.py  corta, transcribe, compone y renderiza a part
 video-lachola/plantillas/          tarjeta final y video.json de ejemplo
 video-lachola/references/          detalles probados: cortes, audio, medidas por formato
 video-lachola/scripts/             ayudas para ajustar los cortes a los silencios
+herramientas/sincronizar-marca.sh  (DGZ) copia logos, fuente y motivos desde el proyecto privado de La Chola
+CLAUDE.md                          reglas para quien mejora la skill
 ```
+
+## Mejorar la skill
+
+Lee `CLAUDE.md`: cada mejora va en su rama, se prueba con un vídeo de prueba y se sube con un Pull Request.
 
 ## Uso y derechos
 

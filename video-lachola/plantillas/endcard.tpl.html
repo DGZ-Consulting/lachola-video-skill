@@ -1,0 +1,165 @@
+<template>
+  <!-- Tarjeta final de La Chola. build.py rellena los __CAMPOS__ con marca.json y el bloque "tarjeta" de video.json. -->
+  <style>
+    @font-face {
+      font-family: "Baloo";
+      src: url("assets/fonts/Baloo2-Variable.ttf") format("truetype");
+      font-weight: 400 800;
+      font-style: normal;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Baloo", sans-serif;
+      color: __TEXTO__;
+      overflow: hidden;
+    }
+    #ec-panel {
+      position: absolute;
+      inset: 0;
+      background-color: __FONDO__;
+      background-image: url("assets/img/motivo.svg");
+      background-size: 384px 192px;
+      background-repeat: repeat;
+      border-radius: 56px 56px 0 0;
+    }
+    #ec-content {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: __PT__px;
+      bottom: __PB__px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: __GAP__px;
+      text-align: center;
+      padding: 0 70px;
+    }
+    #ec-logo {
+      height: __LOGOH__px;
+      width: auto;
+      display: block;
+    }
+    #ec-chip {
+      display: inline-block;
+      background: __ACENTO__;
+      color: __SOBRE_ACENTO__;
+      border-radius: 999px;
+      padding: 6px 30px 8px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    #ec-title {
+      font-size: __TITLE__px;
+      line-height: 1.02;
+      font-weight: 800;
+      text-transform: uppercase;
+      max-width: 940px;
+    }
+    .pill {
+      display: inline-block;
+      background: __ACENTO__;
+      color: __SOBRE_ACENTO__;
+      border-radius: 999px;
+      padding: 0 0.3em 0.04em;
+    }
+    #ec-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+      max-width: 880px;
+    }
+    .ec-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: __FILA_BG__;
+      border: 1px solid __FILA_BORDE__;
+      border-radius: 24px;
+      padding: 12px 28px 14px;
+      font-size: __ROW__px;
+      font-weight: 600;
+      text-align: left;
+    }
+    .ec-row svg {
+      width: __ICON__px;
+      height: __ICON__px;
+      flex: none;
+      stroke: __ICONO__;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ec-row small {
+      font-size: 0.8em;
+      font-weight: 500;
+      opacity: 0.75;
+      margin-left: 6px;
+    }
+    #ec-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: __ACENTO__;
+      color: __SOBRE_ACENTO__;
+      border-radius: 999px;
+      padding: 22px 56px 26px;
+      font-size: __CTAFS__px;
+      font-weight: 800;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+    }
+    #ec-cta-arrow {
+      display: inline-block;
+    }
+    #ec-pie {
+      font-size: __PIEFS__px;
+      font-weight: 700;
+      color: __ICONO__;
+    }
+    #ec-franja {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 42px;
+      background-image: url("assets/img/franja.svg");
+      background-size: 48px 42px;
+      background-repeat: repeat-x;
+    }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="__W__" data-height="__H__">
+    <div id="ec-panel"></div>
+    <div id="ec-content">
+      <img id="ec-logo" class="ec-in" src="assets/img/logo.png" alt="La Chola" />
+      __CHIP__
+      __TITULO__
+      <div id="ec-details">
+__FILAS__
+      </div>
+      __CTA__
+      <div id="ec-pie" class="ec-in">__PIE__</div>
+    </div>
+    <div id="ec-franja" data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ec-panel", { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: "power3.out" }, 0);
+      tl.fromTo("#ec-panel", { borderRadius: "56px 56px 0px 0px" }, { borderRadius: "0px 0px 0px 0px", duration: 0.3, ease: "power2.out", immediateRender: false }, 0.4);
+      tl.fromTo("#ec-content .ec-in", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", stagger: 0.08 }, 0.3);
+      tl.fromTo("#ec-logo", { scale: 0.85, rotation: -4 }, { scale: 1, rotation: 0, duration: 0.6, ease: "back.out(2)" }, 0.3);
+      tl.fromTo("#ec-franja", { yPercent: 100 }, { yPercent: 0, duration: 0.4, ease: "power2.out" }, 0.6);
+      if (document.querySelector("#ec-cta")) {
+        tl.fromTo("#ec-cta", { scale: 1 }, { scale: 1.06, duration: 0.35, ease: "power2.out", yoyo: true, repeat: 3 }, 1.4);
+        tl.fromTo("#ec-cta-arrow", { x: 0 }, { x: 10, duration: 0.35, ease: "power2.inOut", yoyo: true, repeat: 3 }, 1.4);
+      }
+      window.__timelines["endcard"] = tl;
+    })();
+  </script>
+</template>

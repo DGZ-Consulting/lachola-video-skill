@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 28" width="32" height="28">
+<!-- Franja aguayo de La Chola: colores de la manta del logo + turquesa del local. Se repite en horizontal. -->
+<rect width="32" height="28" fill="#31155E"/>
+<rect y="0" width="32" height="3" fill="#E0447C"/>
+<rect y="3" width="32" height="2" fill="#C06E37"/>
+<rect y="5" width="32" height="3" fill="#ECB735"/>
+<rect y="20" width="32" height="3" fill="#ECB735"/>
+<rect y="23" width="32" height="2" fill="#C06E37"/>
+<rect y="25" width="32" height="3" fill="#E0447C"/>
+<path d="M16 9.5 L20.5 14 L16 18.5 L11.5 14 Z" fill="#ECB735"/>
+<path d="M16 12 L18 14 L16 16 L14 14 Z" fill="#31155E"/>
+<rect x="0" y="12.5" width="3" height="3" fill="#00C2DE"/>
+<rect x="29" y="12.5" width="3" height="3" fill="#00C2DE"/>
+</svg>

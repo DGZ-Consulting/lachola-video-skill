@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Proyectos de prueba o de trabajo: no van al repo
+raw/
+trabajo/
+entrega/
+revision/
+hf-*/

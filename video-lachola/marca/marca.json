@@ -1,0 +1,71 @@
+{
+  "cliente": "La Chola",
+  "nota": "Kit de marca para vídeo. Dirección «Noche de brasa». Rutas relativas a esta carpeta. Lo lee plantillas/build.py.",
+  "fuente": {
+    "archivo": "fuentes/Baloo2-Variable.ttf",
+    "familia": "Baloo 2",
+    "pesos": "400 800",
+    "titulares": "800, en mayúsculas, la palabra clave sobre píldora oro"
+  },
+  "logos": {
+    "completo": "logos/la-chola-logo-2048.png",
+    "nombre": "logos/la-chola-nombre-2048.png",
+    "emblema": "logos/la-chola-emblema-1024.png",
+    "avatar": "logos/la-chola-avatar-1080.png",
+    "svg": ["logos/la-chola-logo.svg", "logos/la-chola-nombre.svg", "logos/la-chola-emblema.svg"],
+    "uso": "Los PNG tienen fondo transparente y se leen sobre negro y sobre turquesa. El avatar ya trae fondo negro."
+  },
+  "locales": {
+    "ristorante": {
+      "nombre": "La Chola · Ristorante",
+      "ambiente": "de noche",
+      "fondo": "#000000",
+      "superficie": "#141414",
+      "acento": "#ECB735",
+      "texto": "#FFFFFF",
+      "texto_sobre_acento": "#000000",
+      "motivo": "motivos/tocapu-negro.svg",
+      "direccion": "Via Guglielmo Pepe, 2 · Busto Arsizio (VA)",
+      "whatsapp": "+39 371 598 6823",
+      "instagram": "@lachola_bustoarsizio",
+      "claim": "Sapori senza traduzioni"
+    },
+    "caffe": {
+      "nombre": "La Chola Caffè",
+      "ambiente": "de día",
+      "fondo": "#00C2DE",
+      "superficie": "#00ADC6",
+      "acento": "#000000",
+      "texto": "#000000",
+      "texto_sobre_acento": "#ECB735",
+      "motivo": "motivos/tocapu-turquesa.svg",
+      "direccion": "Via Luciano Manara, 1F · Busto Arsizio (VA)",
+      "whatsapp": "+39 375 887 1890",
+      "instagram": "@lacholacaffebustoarsizio",
+      "claim": "In lingua originale",
+      "nota": "Turquesa medido del avatar de Instagram: confirmar con la pintura de la fachada."
+    }
+  },
+  "colores": {
+    "negro": "#000000",
+    "oro": "#ECB735",
+    "oro_sombra": "#C9911D",
+    "blanco": "#FFFFFF",
+    "crema": "#FFF8EC",
+    "carbon": "#141414",
+    "turquesa": "#00C2DE",
+    "rojo": "#B30A13",
+    "piel": "#CCA097",
+    "rosa": "#C77D7E",
+    "morado": "#31155E",
+    "fucsia": "#E0447C",
+    "naranja": "#C06E37"
+  },
+  "proporcion": "negro 65 % · oro 20 % · blanco, turquesa y manta 5 % cada uno",
+  "franja": "motivos/franja-aguayo.svg",
+  "claims": {
+    "marca": "Sapori senza traduzioni",
+    "caffe": "In lingua originale",
+    "eventos": "Perú a tavola"
+  }
+}

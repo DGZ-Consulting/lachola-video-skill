@@ -1,0 +1,48 @@
+{
+  "_nota": "Ejemplo: una persona presenta la oferta del martes. Copia este archivo al proyecto como video.json y cambia todo. Los campos que empiezan por _ se ignoran. Precios marcados «Esempio»: confírmalos antes de entregar.",
+  "nombre": "lachola-pollo-martedi",
+  "version": "v1",
+  "local": "ristorante",
+  "fuente": "raw/IN.mp4",
+  "idioma": "it",
+  "audio_original": "voz",
+
+  "_segmentos": "Segundos de la fuente. z9/z45 = zoom en 9:16 y 4:5. Ajusta in/out a silencios con scripts/snap_cuts.py.",
+  "segmentos": [
+    {"id": "A", "in": 0.00, "out": 2.40, "z9": 1.10, "z45": 1.00},
+    {"id": "B", "in": 2.95, "out": 7.80, "z9": 1.20, "z45": 1.12},
+    {"id": "C", "in": 8.30, "out": 14.10, "z9": 1.10, "z45": 1.00},
+    {"id": "D", "in": 14.60, "out": 19.90, "z9": 1.15, "z45": 1.06}
+  ],
+  "punch": [
+    {"en": "C+2.0", "z9": 1.22, "z45": 1.12}
+  ],
+
+  "_correcciones": "Palabra exacta de whisper (con su puntuación) → texto bueno. Revisa la lista que imprime build.py.",
+  "correcciones": {"Peppe,": "Pepe,", "Peppe.": "Pepe."},
+  "quitar_palabras": [],
+  "enfasis": ["Ciao!"],
+
+  "gancho": {"antetitulo": "Ogni martedì", "titulo": "Pollo <b>a la brasa</b>", "hasta": "B+0.8"},
+  "etiquetas": [
+    {"desde": "C", "hasta": "D", "texto": "Pollo intero + bibita 1,5 L · <b>25 €</b> · Esempio"}
+  ],
+
+  "tarjeta": {
+    "_desde": "Cuándo entra: aquí, con la frase «scriveteci su WhatsApp». Sin este campo, entra al acabar la voz.",
+    "desde": "D+2.6",
+    "chip": "Ogni martedì",
+    "titulo": "Pollo <b>a la brasa</b>",
+    "filas": [
+      {"icono": "pin", "texto": "Via Guglielmo Pepe, 2", "nota": "Busto Arsizio"},
+      {"icono": "whatsapp", "texto": "+39 371 598 6823"}
+    ],
+    "cta": "Scrivici su WhatsApp"
+  },
+  "fin_espera": 2.5,
+
+  "musica": "",
+  "musica_db": -8,
+  "musica_desde": 0,
+  "salida": "entrega"
+}
